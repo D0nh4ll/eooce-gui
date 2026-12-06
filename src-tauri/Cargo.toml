@@ -1,0 +1,53 @@
+[package]
+name = "singbox-gui"
+version = "1.0.0"
+description = "Local Windows desktop SSH client for eooce sing-box"
+authors = ["Sing-box GUI"]
+edition = "2021"
+
+[lib]
+name = "singbox_gui_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[[bin]]
+name = "SingboxGUI"
+path = "src/main.rs"
+
+[build-dependencies]
+tauri-build = { version = "2.8.0", features = [] }
+
+[dependencies]
+tauri = { version = "2.13.0", features = [] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["full"] }
+thiserror = "2"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["fmt"] }
+rust-ini = "0.21.3"
+base64 = "0.22"
+chrono = { version = "0.4", features = ["serde"] }
+russh = { version = "0.66.1", default-features = false, features = [
+    "ring",
+    "flate2",
+    "cipher-aes-cbc",
+    "cipher-aes-ctr",
+    "cipher-aes-gcm",
+    "kex-dh",
+    "kex-ecdh",
+    "key-ecdsa",
+    "key-rsa",
+    "key-encryption",
+    "hash-sha1",
+] }
+russh-sftp = "4.0.0"
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.101.0", features = [
+    "Win32_Foundation",
+    "Win32_Security_Cryptography",
+    "Win32_System_Memory",
+] }
+
+[dev-dependencies]
+tempfile = "3"

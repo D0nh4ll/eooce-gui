@@ -1,0 +1,21 @@
+{
+  "repository": "https://github.com/eooce/Sing-box",
+  "target_script": "sing-box.sh",
+  "pinned_commit": "b1c3e10be74818902f8d2e961f662d839eda9439",
+  "commit_date": "2026-11-27T21:44:23+08:00",
+  "commit_message": "Enhance domain selection with custom input domain",
+  "script_header_updated": "2026.11.25",
+  "script_lines": 2578,
+  "adapter_version": 1,
+  "adapter_patch_version": "1.0.0",
+  "excluded_upstream_files": [
+    "sb_serv00.sh",
+    "sb4.sh",
+    "sb_00.sh",
+    "go/",
+    "java/",
+    "nodejs/",
+    "php/",
+    "python/"
+  ]
+}

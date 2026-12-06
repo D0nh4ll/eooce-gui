@@ -1,0 +1,26 @@
+# Credentials & local tokens (NEVER commit)
+github token/
+*token*.txt
+config.ini
+*.log
+*.pem
+*.key
+
+# Node / Frontend build artifacts
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Rust / Tauri build artifacts
+src-tauri/target/
+src-tauri/gen/
+
+# Cloned upstream repo (pinned baseline metadata is tracked in upstream/UPSTREAM_PIN.json)
+upstream/Sing-box/
+
+# OS / IDE junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

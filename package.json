@@ -1,0 +1,26 @@
+{
+  "name": "singbox-gui",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc --noEmit && vite build",
+    "tauri": "tauri"
+  },
+  "dependencies": {
+    "@element-plus/icons-vue": "^2.3.2",
+    "@tauri-apps/api": "^2.13.0",
+    "element-plus": "^2.14.9",
+    "qrcode": "^1.5.4",
+    "vue": "^3.5.47"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.13.0",
+    "@types/qrcode": "^1.5.6",
+    "@vitejs/plugin-vue": "^6.1.1",
+    "typescript": "^5.8.3",
+    "vite": "^8.4.1",
+    "vue-tsc": "^3.1.8"
+  }
+}
